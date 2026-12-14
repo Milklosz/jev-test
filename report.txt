@@ -3,16 +3,16 @@ Kolumna 'po kosztach' odejmuje zalozone 15% (poslizg + oplaty).
 horyzont grupa  ilosc    zielone   mediana   po kosztach
 1h       buy        0          -         -             -
 1h       luzny     11        55%      1.5%        -13.5%
-1h       rugchk   180        23%    -40.4%        -55.4%
-1h       pass     547        28%    -38.3%        -53.3%
+1h       rugchk   200        24%    -40.5%        -55.5%
+1h       pass     620        28%    -39.2%        -54.2%
 6h       buy        0          -         -             -
 6h       luzny     11        45%     -5.2%        -20.2%
-6h       rugchk   180        23%    -44.2%        -59.2%
-6h       pass     547        26%    -42.6%        -57.6%
+6h       rugchk   200        23%    -44.9%        -59.9%
+6h       pass     620        26%    -43.0%        -58.0%
 24h      buy        0          -         -             -
 24h      luzny     11        45%     -4.4%        -19.4%
-24h      rugchk   174        17%    -62.9%        -77.9%
-24h      pass     537        17%    -63.8%        -78.8%
+24h      rugchk   199        16%    -65.8%        -80.8%
+24h      pass     613        16%    -65.4%        -80.4%
 grupa 'rugchk' = WSZYSTKIE tokeny z czystym kontraktem (bez Jeva): porownaj z 'luzny', zeby zobaczyc, czy Jev cos dodaje ponad sama kontrole kontraktu.
 grupa 'luzny' = ta sama odpowiedz Jeva oceniona luzniejsza bramka (action buy/watch, organic>=0.50, late<0.80, exit_risk<=4, RISK ok); drugi test.
 
